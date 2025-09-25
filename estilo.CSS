@@ -1,0 +1,47 @@
+@charset "utf-8";
+/* CSS Document */
+
+img{
+	height: 300px;
+	width: 500px;
+}
+a {
+	color: DeepSkyBlue;
+}	
+
+h1 {
+	text-align: center;
+	color: yellow;
+}	
+
+.corpo {
+	background-color: DarkGreen;
+    color: white;
+}
+
+.titulo {
+    font: "Arial" ;
+    font-family: Verdana, Geneva , sans-serif;
+    color:yellow ;
+    text-align:center;
+    font-size:38px;
+}
+
+.paragrafo {
+    font:"Verdana";
+    font-family: Verdana,Geneva, sans-serif;
+    color:white;
+    text-align:left;
+    font-size:medium;
+}
+
+.texto {
+   font:"Geneva";
+   font-family: Verdana,Geneva, sans-serif;
+   color:white;
+   text-align:center;
+   font-size:18px;	
+   font-style:bold;
+}
+
+
